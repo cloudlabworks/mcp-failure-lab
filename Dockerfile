@@ -3,7 +3,7 @@ LABEL io.modelcontextprotocol.server.name="io.github.cloudlabworks/mcp-failure-l
 LABEL org.opencontainers.image.source="https://github.com/cloudlabworks/mcp-failure-lab"
 LABEL org.opencontainers.image.licenses="MIT"
 WORKDIR /app
-COPY package.json package-lock.json ./
+COPY --chmod=0644 package.json package-lock.json ./
 RUN npm ci --ignore-scripts --no-audit --no-fund
 COPY --chown=node:node server.mjs runner.mjs config.mjs ./
 COPY --chown=node:node test ./test
