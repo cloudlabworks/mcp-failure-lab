@@ -1,5 +1,7 @@
 # MCP Failure Lab
 
+[![Tests](https://github.com/cloudlabworks/mcp-failure-lab/actions/workflows/test.yml/badge.svg)](https://github.com/cloudlabworks/mcp-failure-lab/actions/workflows/test.yml)
+
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/cloudlabworks/mcp-failure-lab/badge)](https://scorecard.dev/viewer/?uri=github.com/cloudlabworks/mcp-failure-lab)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16205/badge)](https://www.bestpractices.dev/projects/16205)
 [![cloudlabworks/mcp-failure-lab MCP server](https://glama.ai/mcp/servers/cloudlabworks/mcp-failure-lab/badges/score.svg)](https://glama.ai/mcp/servers/cloudlabworks/mcp-failure-lab)
@@ -134,3 +136,7 @@ See the [paper page](https://cloudlabworks.dev/papers/mcp-failure-lab) for the a
   url = {https://doi.org/10.5281/zenodo.23720942}
 }
 ```
+
+## Support
+
+Use [GitHub Issues](https://github.com/cloudlabworks/mcp-failure-lab/issues) for bugs and usage questions. Include the version and a minimal example with sensitive data removed. Report security concerns privately as described in [SECURITY.md](SECURITY.md). Support is best effort.
